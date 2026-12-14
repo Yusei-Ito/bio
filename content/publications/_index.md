@@ -29,13 +29,13 @@ description: "Publications"
 ---
 
 ## International Conferences (Peer-reviewed)
-[6] <ins>Yusei Ito</ins>, Yuki Nishihori, Kanta Ono, "A Prototype-Guided Solver for Crystal Structure Determination from Powder X-ray Diffraction," NeurIPS 2026 Workshop on AI for Accelerated Materials Design, Sydney, Australia, December (2026).
+[6] <ins>Yusei Ito</ins>, Yuki Nishihori, Kanta Ono, ["A Prototype-Guided Solver for Crystal Structure Determination from Powder X-ray Diffraction,"](https://openreview.net/forum?id=azBYe3Yuux) NeurIPS 2026 Workshop on AI for Accelerated Materials Design, Sydney, Australia, December (2026).
 <br>
 <br>
-[5] Klea Ziu, Ayala V. Cohen, <ins>Yusei Ito</ins>, Aidar Alimbayev, Leeor Kronik, Martin Takáč, "UMA-DOS: Transfer Learning from Pretrained Atomistic Models for Density of States Prediction," NeurIPS 2026 Workshop on AI for Accelerated Materials Design, Sydney, Australia, December (2026).
+[5] Klea Ziu, Ayala V. Cohen, <ins>Yusei Ito</ins>, Aidar Alimbayev, Leeor Kronik, Martin Takáč, ["UMA-DOS: Transfer Learning from Pretrained Atomistic Models for Density of States Prediction,"](https://openreview.net/forum?id=3sYMCugFMW) NeurIPS 2026 Workshop on AI for Accelerated Materials Design, Sydney, Australia, December (2026).
 <br>
 <br>
-[4] Deepak Kumar, <ins>Yusei Ito</ins>, Aidar Alimbayev, Klea Ziu, Martin Takáč, "LAMP-QDF: Local Attention Map for Potential in Quantum Deep Field," NeurIPS 2026 Workshop on AI for Drug Discovery, Sydney, Australia, December (2026).
+[4] Deepak Kumar, <ins>Yusei Ito</ins>, Aidar Alimbayev, Klea Ziu, Martin Takáč, ["LAMP-QDF: Local Attention Map for Potential in Quantum Deep Field,"](https://openreview.net/forum?id=dZYYfEqWm0) NeurIPS 2026 Workshop on AI for Drug Discovery, Sydney, Australia, December (2026).
 <br>
 <br>
 [3] <ins>Yusei Ito</ins>, Aidar Alimbayev\*, Klea Ziu\*, Deepak Kumar\*, Kanta Ono, Martin Takáč, [“Revisiting the Form of Attention with Positional Encoding for Molecular Structures,”](https://openreview.net/forum?id=QGXY4FeSff) ICML 2026 Workshop on AI for Physics, Seoul, South Korea, July (2026).
