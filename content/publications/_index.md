@@ -70,7 +70,7 @@ description: "Publications"
 [3] Yasuo Takeichi, <ins>Yusei Ito</ins>, Yasuhiro Niwa, Masuo Kimura, Kanta Ono, "Development and conventional analysis of gigapixel imaging XAFS," 16th International Conference on X-Ray Microscopy (XRM 2024), Lund, Sweden, August (2024).
 <br>
 <br>
-[2] <ins>Yusei Ito</ins>, Yasuo Takeichi, Hideitsu Hino, Reiko Murao, Kanta, Ono, “Gigapixel X-ray micro-spectroscopy data analysis by using machine learning,” Twenty-Sixth Congress and General Assembly of the International Union of Crystallography (IUCr 2023), Melbourne, Australia, August (2023).
+[2] <ins>Yusei Ito</ins>, Yasuo Takeichi, Hideitsu Hino, Reiko Murao, Kanta Ono, “Gigapixel X-ray micro-spectroscopy data analysis by using machine learning,” Twenty-Sixth Congress and General Assembly of the International Union of Crystallography (IUCr 2023), Melbourne, Australia, August (2023).
 <br>
 <br>
 [1] Yasuo Takeichi, <ins>Yusei Ito</ins>, Yasuhiro Niwa, Reiko Murao, Masao Kimura, Kanta Ono, "Development of gigapixel imaging XAFS," Twenty-Sixth Congress and General Assembly of the International Union of Crystallography (IUCr 2023), Melbourne, Australia, August (2023).
